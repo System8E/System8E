@@ -1,4 +1,4 @@
-I code for a hobby, and may share my work occasionally.
+# detlalune
 
 <!---
 System8E/System8E is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
